@@ -16,6 +16,14 @@ I'm a Computer Science and Artificial Intelligence student at Adelphi University
 
 ## Selected Projects
 
+### Codebase Memory Map
+Interactive full-stack developer tool for understanding unfamiliar repositories faster. Built with Next.js, React, TypeScript, PostgreSQL, and React Flow.
+
+- Built a visual repository mapping platform that turns codebases into explorable graphs with summaries, onboarding guidance, and file-level context
+- Designed the architecture to separate repository ingestion, code analysis, search, and persistence so the system stays modular and extensible
+- Added support for GitHub-based repository ingestion and local codebase uploads to make the tool useful across real developer workflows
+- Repository: [github.com/tymofiikalnytskyi/codebase-memory-map](https://github.com/tymofiikalnytskyi/codebase-memory-map)
+
 ### MemoryChat
 Full-stack AI chatbot built with Next.js, React, TypeScript, Node.js, and a locally hosted LLM.
 
